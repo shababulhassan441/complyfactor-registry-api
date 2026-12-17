@@ -1,0 +1,12 @@
+services:
+  registry-api:
+    build: .
+    restart: unless-stopped
+    init: true
+    ports:
+      - "127.0.0.1:3010:3010"
+    volumes:
+      - registry-data:/data
+
+volumes:
+  registry-data:

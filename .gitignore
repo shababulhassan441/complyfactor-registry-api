@@ -8,3 +8,5 @@ node_modules/
 Thumbs.db
 
 *.lock
+# Registry cache written by the server
+data/
